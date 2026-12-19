@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clinique dentaire à El Jadida — démo</title>
+<meta name="description" content="Démo de site proposée pour une clinique dentaire à El Jadida (Lot Gare) : soins, esthétique, urgences. Page de démonstration, non officielle.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b3b45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230e7c86'/%3E%3Cpath d='M16 8c-3 0-4 1.6-4 4 0 2 .6 3 .9 4.6.3 1.7.2 5.4 2 5.4 1.3 0 1-3.6 1.1-4.6.1-1 1.9-1 2 0 .1 1-.2 4.6 1.1 4.6 1.8 0 1.7-3.7 2-5.4.3-1.6.9-2.6.9-4.6 0-2.4-1-4-4-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="Clinique Dentaire Al Andalus">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path d="M16 6c-3.6 0-5 2-5 4.9 0 2.4.8 3.7 1.2 5.7.4 2.1.2 6.7 2.5 6.7 1.6 0 1.2-4.4 1.3-5.7.1-1.2 2.3-1.2 2.4 0 .1 1.3-.3 5.7 1.3 5.7 2.3 0 2.1-4.6 2.5-6.7.4-2 1.2-3.3 1.2-5.7C23 8 21.6 6 18 6z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-txt">
+        <strong>Clinique Dentaire Al Andalus</strong>
+        <small data-i18n="brand.sub">Dr Biyad Mohammed Chouaib · El Jadida</small>
+      </span>
+    </a>
+
+    <nav class="head-nav" aria-label="Navigation">
+      <a href="#soins" data-i18n="nav.services">Soins</a>
+      <a href="#deroulement" data-i18n="nav.how">Déroulement</a>
+      <a href="#avis" data-i18n="nav.reviews">Avis</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#infos" data-i18n="nav.contact">Accès</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Changer de langue">
+        <span data-lang-label="fr" class="is-on">FR</span><span aria-hidden="true">/</span><span data-lang-label="ar">ع</span>
+      </button>
+      <a class="btn btn-solid head-cta" href="tel:+212696750966">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6.6 3h2.2l1.5 3.7-1.9 1.4a11 11 0 005.5 5.5l1.4-1.9L19 13.2v2.2a2.6 2.6 0 01-2.9 2.6A15.6 15.6 0 014 6a2.6 2.6 0 012.6-3z" fill="currentColor"/></svg>
+        <span class="cta-full" data-i18n="cta.book">Prendre rendez-vous</span>
+        <span class="cta-short" data-i18n="cta.bookShort">Rendez-vous</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Cabinet dentaire · El Jadida, Lot Gare</p>
+      <h1><span data-i18n="hero.h1a">Des soins dentaires</span><br><em data-i18n="hero.h1b">simples, propres et sans stress.</em></h1>
+      <p class="lede" data-i18n="hero.lede">Soins courants, esthétique du sourire et urgences dentaires, sur rendez-vous, à El Jadida. Vous appelez, vous avez une réponse, vous êtes reçu.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-solid btn-lg" href="tel:+212696750966">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 3h2.2l1.5 3.7-1.9 1.4a11 11 0 005.5 5.5l1.4-1.9L19 13.2v2.2a2.6 2.6 0 01-2.9 2.6A15.6 15.6 0 014 6a2.6 2.6 0 012.6-3z" fill="currentColor"/></svg>
+          <span data-i18n="cta.call">Appeler le 06 96 75 09 66</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/212696750966?text=Bonjour%2C%20je%20souhaite%20un%20rendez-vous%20%C3%A0%20la%20clinique%20dentaire." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zm0 2a7 7 0 016.1 10.5l-.3.5.6 2.2-2.3-.6-.5.3A7 7 0 1112 5z" fill="currentColor"/><path d="M9 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.4.7 1.2 1.5 2 1.9.3.1.4.1.6-.1l.5-.6c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.3.4 0 .6-.3 1.4-.9 1.7-.6.3-1.5.4-2.6 0-1.1-.5-2.4-1.4-3.4-2.5-1-1.1-1.7-2.4-2-3.4-.3-1 0-1.6.2-1.9z" fill="currentColor"/></svg>
+          <span data-i18n="cta.whatsapp">WhatsApp</span>
+        </a>
+      </div>
+
+      <ul class="trust">
+        <li><span class="stars" aria-hidden="true">★★★★★</span> <span><strong>5,0</strong> <span data-i18n="trust.reviews">sur Google · 99 avis</span></span></li>
+        <li><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z" fill="currentColor"/></svg> <span data-i18n="trust.place">Lot Gare, El Jadida</span></li>
+        <li><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm1 4v5l3.5 2-1 1.7L11 13V7z" fill="currentColor"/></svg> <span data-i18n="trust.fast">Réponse rapide par téléphone</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Urgence -->
+  <section class="urgent" id="urgence">
+    <div class="wrap urgent-inner">
+      <div class="urgent-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3l9 16H3z" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 9v4M12 16h.01" stroke="currentColor" stroke-width="2.2"/></svg>
+      </div>
+      <div class="urgent-txt">
+        <h2 data-i18n="urgent.title">Urgence dentaire</h2>
+        <p data-i18n="urgent.text">Douleur forte, dent cassée, saignement ou gonflement : n’attendez pas. Appelez la clinique, on vous dit tout de suite quoi faire et quand venir. En attendant : évitez le chaud, le sucre et le froid, et ne percez pas un abcès vous-même.</p>
+      </div>
+      <a class="btn btn-urgent" href="tel:+212696750966">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.6 3h2.2l1.5 3.7-1.9 1.4a11 11 0 005.5 5.5l1.4-1.9L19 13.2v2.2a2.6 2.6 0 01-2.9 2.6A15.6 15.6 0 014 6a2.6 2.6 0 012.6-3z" fill="currentColor"/></svg>
+        <span>06 96 75 09 66</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Soins -->
+  <section class="section" id="soins">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="services.eyebrow">Soins</p>
+        <h2 data-i18n="services.title">Ce que nous soignons</h2>
+        <p class="section-sub" data-i18n="services.sub">Du contrôle de routine à l’implant, chaque soin commence par une explication claire et un devis avant de commencer.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3c-3 0-4.2 1.6-4.2 4 0 2 .7 3 1 4.6.3 1.7.2 5.4 2 5.4 1.3 0 1-3.6 1.1-4.6.1-1 2.1-1 2.2 0 .1 1-.2 4.6 1.1 4.6 1.8 0 1.7-3.7 2-5.4.3-1.6 1-2.6 1-4.6 0-2.4-1.2-4-4.2-4z" fill="currentColor"/></svg></span>
+          <h3 data-i18n="svc.care.t">Soins courants</h3>
+          <p data-i18n="svc.care.d">Caries, plombages, dents cassées : on répare vite et proprement, avec une anesthésie faite pour que ça ne fasse pas mal.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 12a8 8 0 0116 0v4a3 3 0 01-3 3h-2v-2h2a1 1 0 001-1v-1h-3V9h3a6 6 0 00-12 0h3v6H6v1a1 1 0 001 1h2v2H7a3 3 0 01-3-3z" fill="currentColor"/></svg></span>
+          <h3 data-i18n="svc.scale.t">Détartrage</h3>
+          <p data-i18n="svc.scale.d">Nettoyage complet du tartre et de la plaque, pour des gencives saines et une haleine fraîche. À refaire une à deux fois par an.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2l2.2 4.8L19 8l-4 3.7.9 5.3L12 14.6 8.1 17l.9-5.3L5 8l4.8-1.2z" fill="currentColor"/></svg></span>
+          <h3 data-i18n="svc.white.t">Blanchiment</h3>
+          <p data-i18n="svc.white.d">Un sourire plus clair, sans abîmer l’émail : la teinte de départ est évaluée avant, et le résultat est expliqué honnêtement.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M11 2h2v7h7v2h-7v11h-2V11H4V9h7z" fill="currentColor"/></svg></span>
+          <h3 data-i18n="svc.implant.t">Implants</h3>
+          <p data-i18n="svc.implant.d">Remplacer une dent manquante par une dent fixe, avec un bilan et un devis détaillé avant toute intervention.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5h14v4H5zM7 11h10v8H7z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 15h6" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          <h3 data-i18n="svc.ortho.t">Orthodontie</h3>
+          <p data-i18n="svc.ortho.d">Alignement des dents chez l’enfant et l’adulte : l’appareil est choisi après examen, en fonction du cas et du budget.</p>
+        </article>
+
+        <article class="card card-alert">
+          <span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l9 16H3z" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 9v4M12 16h.01" stroke="currentColor" stroke-width="2"/></svg></span>
+          <h3 data-i18n="svc.emerg.t">Urgences dentaires</h3>
+          <p data-i18n="svc.emerg.d">Douleur forte, dent cassée, saignement ou abcès : appelez directement, on vous dit tout de suite quoi faire.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Déroulement -->
+  <section class="section section-alt" id="deroulement">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="how.eyebrow">Comment ça se passe</p>
+        <h2 data-i18n="how.title">Trois étapes, pas de complication</h2>
+      </header>
+
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <h3 data-i18n="how.s1.t">Vous appelez</h3>
+          <p data-i18n="how.s1.d">Un appel au 06 96 75 09 66, ou un message WhatsApp si c’est plus simple pour vous.</p>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <h3 data-i18n="how.s2.t">On vous donne un créneau</h3>
+          <p data-i18n="how.s2.d">La clinique vous propose un jour et une heure, et vous dit ce qu’il faut prévoir.</p>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <h3 data-i18n="how.s3.t">Vous venez</h3>
+          <p data-i18n="how.s3.d">Examen, explication claire du soin à faire, puis devis avant de commencer.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Avis -->
+  <section class="section" id="avis">
+    <div class="wrap why-wrap">
+      <div class="why-copy">
+        <p class="eyebrow" data-i18n="why.eyebrow">La clinique</p>
+        <h2 data-i18n="why.title">Pourquoi les patients recommandent Al Andalus</h2>
+        <p class="section-sub" data-i18n="why.sub">La clinique ne communique pas encore en ligne. Ce sont ses patients qui parlent pour elle.</p>
+
+        <ul class="why-list">
+          <li>
+            <span class="why-ico" aria-hidden="true">★</span>
+            <div>
+              <h3 data-i18n="why.1.t">5,0 sur Google, 99 avis</h3>
+              <p data-i18n="why.1.d">Une note parfaite sur près d’une centaine d’avis, ce qui est rare pour un cabinet dentaire.</p>
+            </div>
+          </li>
+          <li>
+            <span class="why-ico" aria-hidden="true">◎</span>
+            <div>
+              <h3 data-i18n="why.2.t">À Lot Gare, El Jadida</h3>
+              <p data-i18n="why.2.d">Un emplacement simple à trouver et à expliquer à un proche, en plein El Jadida.</p>
+            </div>
+          </li>
+          <li>
+            <span class="why-ico" aria-hidden="true">↗</span>
+            <div>
+              <h3 data-i18n="why.3.t">On répond, et vite</h3>
+              <p data-i18n="why.3.d">Un appel suffit pour avoir une réponse claire : disponibilité, déroulé du soin, ordre de prix.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <aside class="quote-card" aria-label="Avis Google">
+        <div class="quote-top">
+          <span class="stars stars-lg" aria-hidden="true">★★★★★</span>
+          <strong>5,0</strong>
+          <span class="quote-count" data-i18n="why.count">99 avis Google</span>
+        </div>
+        <p class="quote-txt" data-i18n="why.quote">La note et le nombre d’avis de la fiche Google de la clinique. Aucun avis n’est cité ni modifié ici.</p>
+        <p class="quote-note" data-i18n="why.note">Source : fiche Google publique de la clinique.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Rendez-vous -->
+  <section class="section section-alt" id="rdv">
+    <div class="wrap rdv-wrap">
+      <div class="rdv-copy">
+        <p class="eyebrow" data-i18n="form.eyebrow">Rendez-vous</p>
+        <h2 data-i18n="form.title">Demander un rendez-vous</h2>
+        <p class="section-sub" data-i18n="form.sub">Remplissez ces champs : le message s’ouvre dans WhatsApp, prêt à envoyer. La clinique confirme le créneau par téléphone ou par message.</p>
+        <p class="rdv-alt" data-i18n="form.alt">Vous préférez parler à quelqu’un ? Appelez le 06 96 75 09 66.</p>
+      </div>
+
+      <form class="rdv-form" id="rdvForm" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="form.name">Nom et prénom</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-ph="form.name.ph" placeholder="Votre nom">
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="form.phone">Téléphone</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required data-i18n-ph="form.phone.ph" placeholder="06 …">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-day" data-i18n="form.day">Jour souhaité</label>
+            <input id="f-day" name="day" type="text" data-i18n-ph="form.day.ph" placeholder="Ex. mardi ou 24/12">
+          </div>
+          <div class="field">
+            <label for="f-time" data-i18n="form.time">Heure souhaitée</label>
+            <input id="f-time" name="time" type="text" data-i18n-ph="form.time.ph" placeholder="Ex. matin, 15h">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-reason" data-i18n="form.reason">Motif</label>
+          <select id="f-reason" name="reason">
+            <option value="" data-i18n="form.reason.choose">Choisir…</option>
+            <option value="Consultation / contrôle" data-i18n="form.reason.check">Consultation / contrôle</option>
+            <option value="Détartrage" data-i18n="form.reason.scale">Détartrage</option>
+            <option value="Carie / soin" data-i18n="form.reason.care">Carie / soin</option>
+            <option value="Blanchiment" data-i18n="form.reason.white">Blanchiment</option>
+            <option value="Implant" data-i18n="form.reason.implant">Implant</option>
+            <option value="Orthodontie" data-i18n="form.reason.ortho">Orthodontie</option>
+            <option value="Urgence / douleur" data-i18n="form.reason.emerg">Urgence / douleur</option>
+          </select>
+        </div>
+        <button class="btn btn-solid btn-lg form-submit" type="submit" data-i18n="form.send">Envoyer sur WhatsApp</button>
+        <p class="form-note" data-i18n="form.note">Aucune donnée n’est stockée sur ce site : le message part directement dans WhatsApp.</p>
+        <p class="form-error" id="formError" role="alert" hidden data-i18n="form.error">Ajoutez au moins votre nom et votre téléphone.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+        <h2 data-i18n="faq.title">Les questions que l’on nous pose</h2>
+      </header>
+
+      <div class="faq">
+        <details>
+          <summary data-i18n="faq.q1">J’ai très mal, est-ce une urgence ?</summary>
+          <p data-i18n="faq.a1">Une douleur forte, une dent cassée, un saignement ou un gonflement sont des urgences : appelez la clinique au 06 96 75 09 66 sans attendre. En attendant le rendez-vous, évitez le chaud, le froid et le sucre, et ne percez pas un abcès vous-même.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Comment se passe un premier rendez-vous ?</summary>
+          <p data-i18n="faq.a2">Le premier rendez-vous sert d’abord à examiner et à expliquer ce qu’il y a à faire, puis à donner un devis avant de commencer. Pour la liste exacte des documents à apporter, demandez-le à la clinique par téléphone : elle vous dira quoi préparer.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">Travaillez-vous avec les mutuelles ?</summary>
+          <p data-i18n="faq.a3">Les remboursements dépendent de votre contrat et de votre organisme. Demandez à la clinique, au téléphone, si elle travaille avec le vôtre et quelles pièces il faut fournir : c’est la réponse la plus fiable.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">Le blanchiment abîme-t-il les dents ?</summary>
+          <p data-i18n="faq.a4">Un blanchiment encadré par un dentiste n’abîme pas l’émail : la teinte de départ est évaluée, la technique est choisie selon votre cas, et le résultat réel est expliqué avant de commencer. Les tarifs sont à demander à la clinique.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q5">Un implant, ça se passe comment ?</summary>
+          <p data-i18n="faq.a5">Un implant remplace une dent manquante par une dent fixe. Il faut d’abord un examen et un bilan, puis un devis détaillé avant toute intervention. La durée du traitement et le tarif dépendent du cas : ils se discutent au rendez-vous.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q6">J’ai peur du dentiste, est-ce un problème ?</summary>
+          <p data-i18n="faq.a6">C’est très courant, et ce n’est pas un problème. Dites-le à la clinique quand vous prenez rendez-vous, pour que le rendez-vous soit organisé en conséquence : on avance à votre rythme, et vous pouvez demander une pause à tout moment.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q7">Comment payer la consultation ?</summary>
+          <p data-i18n="faq.a7">Les moyens de paiement acceptés et le montant de la consultation sont à confirmer directement avec la clinique au 06 96 75 09 66 : demandez-le au moment du rendez-vous, vous aurez le montant exact avant de venir.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q8">Et pour un enfant ?</summary>
+          <p data-i18n="faq.a8">Précisez l’âge de l’enfant quand vous appelez : la clinique vous dira comment le rendez-vous est organisé et combien de temps prévoir. Pour un premier rendez-vous, venir avec l’enfant détendu et sans rendez-vous scolaire juste après aide beaucoup.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infos -->
+  <section class="section section-alt" id="infos">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow" data-i18n="info.eyebrow">Accès &amp; contact</p>
+        <h2 data-i18n="info.title">Venir, appeler, écrire</h2>
+      </header>
+
+      <div class="infos">
+        <div class="info-card">
+          <h3 data-i18n="info.addr.t">Adresse</h3>
+          <p data-i18n="info.addr.d">Lot Gare, El Jadida</p>
+          <p class="muted" data-i18n="info.addr.n">Repère : à proximité de la gare routière.</p>
+        </div>
+
+        <div class="info-card">
+          <h3 data-i18n="info.tel.t">Téléphone</h3>
+          <p><a class="phone-link" href="tel:+212696750966">06 96 75 09 66</a></p>
+          <p class="muted" data-i18n="info.tel.n">Appels et WhatsApp.</p>
+        </div>
+
+        <div class="info-card">
+          <h3 data-i18n="info.hours.t">Horaires</h3>
+          <p data-i18n="info.hours.d">Sur rendez-vous — appelez-nous</p>
+          <p class="muted" data-i18n="info.hours.n">Les créneaux sont donnés par téléphone, le jour même quand c’est possible.</p>
+        </div>
+
+        <div class="info-card info-card-cta">
+          <h3 data-i18n="info.cta.t">Prendre rendez-vous</h3>
+          <p class="muted" data-i18n="info.cta.n">Le plus rapide : un appel. Sinon, un message WhatsApp avec votre disponibilité.</p>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="tel:+212696750966" data-i18n="cta.callShort">Appeler</a>
+            <a class="btn btn-ghost" href="https://wa.me/212696750966?text=Bonjour%2C%20je%20souhaite%20un%20rendez-vous%20%C3%A0%20la%20clinique%20dentaire." target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <iframe
+          title="Carte — Lot Gare, El Jadida"
+          src="https://maps.google.com/maps?q=Lot%20Gare%2C%20El%20Jadida%2C%20Maroc&z=15&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <p class="note-demo" data-i18n="info.note">Note pour la clinique : l’adresse exacte et les horaires sont à confirmer avant toute mise en ligne. Le téléphone, la note Google et la localisation proviennent de la fiche Google publique.</p>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap final-inner">
+      <h2 data-i18n="final.title">Une dent qui fait mal n’attend pas.</h2>
+      <p data-i18n="final.sub">Appelez la clinique, on vous répond.</p>
+      <a class="btn btn-solid btn-lg" href="tel:+212696750966">06 96 75 09 66</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p><strong>Clinique Dentaire Al Andalus</strong> — <span data-i18n="foot.line">Dr Biyad Mohammed Chouaib · Lot Gare, El Jadida · 06 96 75 09 66</span></p>
+    <p class="foot-demo" data-i18n="foot.demo">Démo — site proposé, non officiel.</p>
+  </div>
+</footer>
+
+<!-- Assistant -->
+<button class="chat-fab" id="chatFab" type="button" aria-expanded="false" aria-controls="chatPanel">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5h16a2 2 0 012 2v8a2 2 0 01-2 2H9l-5 4V7a2 2 0 012-2z" fill="currentColor"/></svg>
+  <span class="chat-fab-txt" data-i18n="chat.fab">Une question ?</span>
+</button>
+
+<aside class="chat-panel" id="chatPanel" aria-hidden="true" aria-label="Assistant">
+  <header class="chat-head">
+    <div>
+      <strong data-i18n="chat.title">Assistant Al Andalus</strong>
+      <small data-i18n="chat.sub">Réponses automatiques · démo</small>
+    </div>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Fermer">✕</button>
+  </header>
+  <div class="chat-log" id="chatLog" role="log" aria-live="polite"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" type="text" data-i18n-ph="chat.ph" placeholder="Écrivez votre question…" autocomplete="off" aria-label="Votre question">
+    <button type="submit" aria-label="Envoyer">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </form>
+  <p class="chat-foot"><span data-i18n="chat.foot">Pour un rendez-vous :</span> <a href="tel:+212696750966">06 96 75 09 66</a></p>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
