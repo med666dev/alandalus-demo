@@ -34,8 +34,13 @@ h3{font-size:17px;font-weight:620}
 p{margin:0}
 
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
-.skip{position:absolute;left:-9999px}
-.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;border-radius:10px;z-index:60}
+/* lien d'évitement : hors écran sans élargir la page (important en arabe / RTL) */
+.skip{
+  position:fixed;top:-100px;inset-inline-start:8px;z-index:60;
+  background:#fff;color:var(--teal-dark);padding:10px 14px;border-radius:10px;
+  box-shadow:var(--shadow-md);text-decoration:none;font-size:14px;
+}
+.skip:focus{top:10px}
 
 /* ---------- entête ---------- */
 .site-head{
