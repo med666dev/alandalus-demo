@@ -24,11 +24,11 @@
       'brand.sub': 'Dr Biyad Mohammed Chouaib · El Jadida',
       'nav.services': 'Soins', 'nav.how': 'Déroulement', 'nav.reviews': 'Avis', 'nav.faq': 'FAQ', 'nav.contact': 'Accès',
       'cta.book': 'Prendre rendez-vous', 'cta.bookShort': 'Rendez-vous', 'cta.call': 'Appeler le 06 96 75 09 66', 'cta.whatsapp': 'WhatsApp', 'cta.callShort': 'Appeler',
-      'hero.eyebrow': 'Cabinet dentaire · El Jadida, Lot Gare',
+      'hero.eyebrow': 'Cabinet dentaire · El Jadida, Av. Ben Badis',
       'hero.h1a': 'Des soins dentaires',
       'hero.h1b': 'simples, propres et sans stress.',
       'hero.lede': 'Soins courants, esthétique du sourire et urgences dentaires, sur rendez-vous, à El Jadida. Vous appelez, vous avez une réponse, vous êtes reçu.',
-      'trust.reviews': 'sur Google · 99 avis', 'trust.place': 'Lot Gare, El Jadida', 'trust.fast': 'Réponse rapide par téléphone',
+      'trust.reviews': 'sur Google · 99 avis', 'trust.place': 'Av. Ben Badis, El Jadida', 'trust.fast': 'Réponse rapide par téléphone',
 
       'urgent.title': 'Urgence dentaire',
       'urgent.text': 'Douleur forte, dent cassée, saignement ou gonflement : n’attendez pas. Appelez la clinique, on vous dit tout de suite quoi faire et quand venir. En attendant : évitez le chaud, le sucre et le froid, et ne percez pas un abcès vous-même.',
@@ -56,7 +56,7 @@
       'why.eyebrow': 'La clinique', 'why.title': 'Pourquoi les patients recommandent Al Andalus',
       'why.sub': 'La clinique ne communique pas encore en ligne. Ce sont ses patients qui parlent pour elle.',
       'why.1.t': '5,0 sur Google, 99 avis', 'why.1.d': 'Une note parfaite sur près d’une centaine d’avis, ce qui est rare pour un cabinet dentaire.',
-      'why.2.t': 'À Lot Gare, El Jadida', 'why.2.d': 'Un emplacement simple à trouver et à expliquer à un proche, en plein El Jadida.',
+      'why.2.t': 'À El Jadida, Av. Ben Badis', 'why.2.d': 'Un emplacement simple à trouver et à expliquer à un proche, en plein El Jadida.',
       'why.3.t': 'On répond, et vite', 'why.3.d': 'Un appel suffit pour avoir une réponse claire : disponibilité, déroulé du soin, ordre de prix.',
       'why.count': '99 avis Google',
       'why.quote': 'La note et le nombre d’avis de la fiche Google de la clinique. Aucun avis n’est cité ni modifié ici.',
@@ -96,18 +96,20 @@
       'faq.a8': 'Précisez l’âge de l’enfant quand vous appelez : la clinique vous dira comment le rendez-vous est organisé et combien de temps prévoir.',
 
       'info.eyebrow': 'Accès & contact', 'info.title': 'Venir, appeler, écrire',
-      'info.addr.t': 'Adresse', 'info.addr.d': 'Lot Gare, El Jadida', 'info.addr.n': 'Repère : à proximité de la gare routière.',
-      'info.tel.t': 'Téléphone', 'info.tel.n': 'Appels et WhatsApp.',
-      'info.hours.t': 'Horaires', 'info.hours.d': 'Sur rendez-vous — appelez-nous',
-      'info.hours.n': 'Les créneaux sont donnés par téléphone, le jour même quand c’est possible.',
+      'info.addr.t': 'Adresse', 'info.addr.d': 'Lot Garden City, villa 6 — 6 Av. Ben Badis, El Jadida 24000', 'info.addr.n': 'Quartier Ibn Badiss, El Jadida.',
+      'info.tel.t': 'Téléphone', 'info.tel.n': 'Appels et WhatsApp.', 'info.tel.lang': 'Consultations en français.',
+      'info.dir.gmaps': 'Itinéraire Google Maps', 'info.dir.waze': 'Waze',
+      'info.hours.t': 'Horaires', 'info.hours.l1': 'Lun – Ven : 10h – 19h', 'info.hours.l2': 'Sam : 10h – 16h', 'info.hours.l3': 'Dim : fermé',
+      'info.hours.rdv': 'Consultations sur rendez-vous.',
+      'info.hours.n': 'Horaires indicatifs, relevés dans des annuaires publics — confirmez par téléphone.',
       'info.cta.t': 'Prendre rendez-vous', 'info.cta.n': 'Le plus rapide : un appel. Sinon, un message WhatsApp avec votre disponibilité.',
-      'info.note': 'Note pour la clinique : l’adresse exacte et les horaires sont à confirmer avant toute mise en ligne. Le téléphone, la note Google et la localisation proviennent de la fiche Google publique.',
+      'info.note': 'Note pour la clinique : l’adresse et les horaires viennent d’annuaires publics et sont à confirmer par la clinique. Le téléphone, la note Google et la localisation viennent de la fiche Google publique.',
 
       'final.title': 'Une dent qui fait mal n’attend pas.', 'final.sub': 'Appelez la clinique, on vous répond.',
-      'foot.line': 'Dr Biyad Mohammed Chouaib · Lot Gare, El Jadida · 06 96 75 09 66',
+      'foot.line': 'Dr Biyad Mohammed Chouaib · 6 Av. Ben Badis, El Jadida · 06 96 75 09 66',
       'foot.demo': 'Démo — site proposé, non officiel.',
 
-      'chat.fab': 'Une question ?', 'chat.title': 'Assistant Al Andalus', 'chat.sub': 'Réponses automatiques · démo',
+      'chat.fab': 'Une question ?', 'chat.title': 'Assistant — Clinique Dentaire Al Andalus', 'chat.sub': 'Dr Biyad Mohammed Chouaib · réponses automatiques · démo',
       'chat.ph': 'Écrivez votre question…', 'chat.foot': 'Pour un rendez-vous :'
     },
 
@@ -116,14 +118,14 @@
       'demo.bar': 'معاينة غير رسمية — هذه الصفحة اقتراح موقع، وليست الموقع الرسمي للعيادة.',
       'demo.close': 'إخفاء هذا التنبيه',
       'brand.name': 'عيادة الأندلس لطب الأسنان',
-      'brand.sub': 'الدكتور بياض محمد شعيب · الجديدة',
+      'brand.sub': 'د. بياض محمد شعيب · الجديدة',
       'nav.services': 'العلاجات', 'nav.how': 'كيف تسير الأمور', 'nav.reviews': 'التقييمات', 'nav.faq': 'أسئلة شائعة', 'nav.contact': 'الوصول',
       'cta.book': 'احجز موعداً', 'cta.bookShort': 'موعد', 'cta.call': 'اتصل على 06 96 75 09 66', 'cta.whatsapp': 'واتساب', 'cta.callShort': 'اتصل',
-      'hero.eyebrow': 'عيادة أسنان · الجديدة، حي المحطة',
+      'hero.eyebrow': 'عيادة أسنان · الجديدة، شارع بن باديس',
       'hero.h1a': 'علاج أسنان',
       'hero.h1b': 'بسيط، نظيف، وبلا توتر.',
       'hero.lede': 'علاجات عادية، تجميل الابتسامة وطوارئ الأسنان، بموعد مسبق، في الجديدة. تتصل، تحصل على جواب، وتُستقبل.',
-      'trust.reviews': '99 تقييماً على غوغل', 'trust.place': 'حي المحطة، الجديدة', 'trust.fast': 'جواب سريع عبر الهاتف',
+      'trust.reviews': '99 تقييماً على غوغل', 'trust.place': 'شارع بن باديس، الجديدة', 'trust.fast': 'جواب سريع عبر الهاتف',
 
       'urgent.title': 'طوارئ الأسنان',
       'urgent.text': 'ألم قوي، سن مكسور، نزيف أو انتفاخ: لا تنتظر. اتصل بالعيادة، ونقول لك فوراً ما يجب فعله ومتى تأتي. في انتظار الموعد: تجنّب الساخن والسكريات والبارد، ولا تفتح الخرّاج بنفسك.',
@@ -151,7 +153,7 @@
       'why.eyebrow': 'العيادة', 'why.title': 'لماذا يوصي المرضى بعيادة الأندلس',
       'why.sub': 'العيادة لا تتواصل بعد عبر الإنترنت. مرضاؤها هم من يتحدثون عنها.',
       'why.1.t': '5,0 على غوغل، 99 تقييماً', 'why.1.d': 'علامة كاملة على قرابة مئة تقييم، وهذا نادر في عيادات الأسنان.',
-      'why.2.t': 'في حي المحطة، الجديدة', 'why.2.d': 'مكان سهل الوصول وسهل الشرح لأي شخص، في قلب الجديدة.',
+      'why.2.t': 'في الجديدة، شارع بن باديس', 'why.2.d': 'مكان سهل الوصول وسهل الشرح لأي شخص، في قلب الجديدة.',
       'why.3.t': 'نجيب، وبسرعة', 'why.3.d': 'مكالمة واحدة تكفي لجواب واضح: التوفر، سير العلاج، وتقدير الثمن.',
       'why.count': '99 تقييماً على غوغل',
       'why.quote': 'العلامة وعدد التقييمات من صفحة العيادة على Google. لا يُقتبس أي تقييم ولا يُعدّل هنا.',
@@ -191,18 +193,20 @@
       'faq.a8': 'اذكر سن الطفل عند الاتصال: ستخبرك العيادة كيف يُنظَّم الموعد وكم من الوقت يجب تخصيصه.',
 
       'info.eyebrow': 'الوصول والتواصل', 'info.title': 'الحضور، الاتصال، المراسلة',
-      'info.addr.t': 'العنوان', 'info.addr.d': 'حي المحطة، الجديدة', 'info.addr.n': 'علامة: قريب من محطة الحافلات.',
-      'info.tel.t': 'الهاتف', 'info.tel.n': 'مكالمات وواتساب.',
-      'info.hours.t': 'أوقات العمل', 'info.hours.d': 'بموعد مسبق — اتصل بنا',
-      'info.hours.n': 'المواعيد تُعطى هاتفياً، وفي نفس اليوم عندما يكون ذلك ممكناً.',
+      'info.addr.t': 'العنوان', 'info.addr.d': 'لوت غاردن سيتي، فيلا 6 — شارع بن باديس، الجديدة 24000', 'info.addr.n': 'حي ابن باديس، الجديدة.',
+      'info.tel.t': 'الهاتف', 'info.tel.n': 'مكالمات وواتساب.', 'info.tel.lang': 'الاستشارات بالفرنسية.',
+      'info.dir.gmaps': 'الاتجاهات على Google Maps', 'info.dir.waze': 'Waze',
+      'info.hours.t': 'أوقات العمل', 'info.hours.l1': 'الاثنين – الجمعة: ⁦10:00 – 19:00⁩', 'info.hours.l2': 'السبت: ⁦10:00 – 16:00⁩', 'info.hours.l3': 'الأحد: مغلق',
+      'info.hours.rdv': 'الاستشارات بموعد مسبق.',
+      'info.hours.n': 'الأوقات إرشادية من أدلة عامة — أكّدوا بالهاتف.',
       'info.cta.t': 'احجز موعداً', 'info.cta.n': 'الأسرع: مكالمة. أو رسالة واتساب مع الوقت المناسب لك.',
-      'info.note': 'ملاحظة للعيادة: العنوان الدقيق وأوقات العمل يجب تأكيدهما قبل أي نشر. الهاتف والتقييم والموقع من صفحة العيادة العامة على Google.',
+      'info.note': 'ملاحظة للعيادة: العنوان وأوقات العمل من أدلة عامة ويجب تأكيدهما من العيادة. الهاتف والتقييم والموقع من صفحة العيادة العامة على Google.',
 
       'final.title': 'سن يؤلم لا ينتظر.', 'final.sub': 'اتصل بالعيادة، سنجيبك.',
-      'foot.line': 'الدكتور بياض محمد شعيب · حي المحطة، الجديدة · 06 96 75 09 66',
+      'foot.line': 'الدكتور بياض محمد شعيب · شارع بن باديس، الجديدة · ⁦06 96 75 09 66⁩',
       'foot.demo': 'نموذج — موقع مقترح، غير رسمي.',
 
-      'chat.fab': 'سؤال؟', 'chat.title': 'مساعد عيادة الأندلس', 'chat.sub': 'أجوبة تلقائية · نموذج',
+      'chat.fab': 'سؤال؟', 'chat.title': 'المساعد — عيادة الأندلس لطب الأسنان', 'chat.sub': 'د. بياض محمد شعيب · أجوبة تلقائية · نموذج',
       'chat.ph': 'اكتب سؤالك…', 'chat.foot': 'لحجز موعد:'
     }
   };
@@ -218,6 +222,7 @@
 
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    updateOpenState(lang);
 
     var nodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < nodes.length; i++) {
@@ -320,9 +325,9 @@
     greeting: 'Bonjour et bienvenue. Je peux vous renseigner sur les soins, les tarifs, les horaires, les urgences ou la prise de rendez-vous. Que souhaitez-vous savoir ?',
     rdv: 'Pour un rendez-vous, le plus simple est d’appeler la clinique au ' + CALL + '. Vous pouvez aussi écrire sur ' + WA_LINK + ' en indiquant le jour qui vous arrange. Les créneaux sont donnés par téléphone.',
     tarif: 'Le prix dépend du soin : un détartrage, une carie et un implant n’ont pas le même tarif. La clinique vous donne un prix précis au téléphone avant le rendez-vous, et un devis avant de commencer. Appelez le ' + CALL + '.',
-    horaires: 'Les consultations se font sur rendez-vous. Appelez le ' + CALL + ' pour connaître les créneaux disponibles : la clinique vous propose le plus tôt possible, parfois le jour même.',
+    horaires: 'La clinique est ouverte du lundi au vendredi de 10h à 19h et le samedi de 10h à 16h ; fermée le dimanche. Les consultations se font sur rendez-vous : appelez le ' + CALL + '. Ces horaires viennent d’annuaires publics, mieux vaut confirmer par téléphone.',
     urgence: 'Si vous avez mal, si une dent est cassée ou si ça saigne : appelez tout de suite le ' + CALL + '. Ne laissez pas passer une douleur forte ou un gonflement. En attendant, évitez le chaud et le sucre.',
-    adresse: 'La clinique est à Lot Gare, El Jadida. Le plus simple est de nous appeler au ' + CALL + ' et on vous explique comment venir.',
+    adresse: 'La clinique est au 6, avenue Ben Badis (Lot Garden City, villa 6), à El Jadida. Elle ouvre du lundi au vendredi de 10h à 19h et le samedi de 10h à 16h. Le plus simple est de nous appeler au ' + CALL + ' et on vous explique comment venir.',
     soins: 'La clinique fait les soins courants (caries, plombages), le détartrage, le blanchiment, les implants, l’orthodontie et les urgences dentaires. Dites-moi lequel vous intéresse.',
     detartrage: 'Le détartrage enlève le tartre et la plaque, pour des gencives saines. C’est un soin rapide, conseillé une à deux fois par an. Pour un rendez-vous : ' + CALL + '.',
     blanchiment: 'Le blanchiment éclaircit la teinte des dents sans abîmer l’émail. La teinte de départ est évaluée avant, et le résultat est expliqué honnêtement. Appelez le ' + CALL + '.',
@@ -341,9 +346,9 @@
     greeting: 'السلام عليكم، مرحباً بك. يمكنني إخبارك عن العلاجات، الأسعار، أوقات العمل، الطوارئ أو حجز الموعد. ما الذي تريد معرفته؟',
     rdv: 'لحجز موعد، الأسهل هو الاتصال بالعيادة على ' + CALL + '. يمكنك أيضاً الكتابة على ' + WA_LINK + ' مع ذكر اليوم المناسب لك. المواعيد تُعطى هاتفياً.',
     tarif: 'الثمن يختلف حسب العلاج: إزالة الجير، التسوس والزرع ليسوا بنفس الثمن. العيادة تعطيك ثمناً دقيقاً هاتفياً قبل الموعد، وتقديراً قبل البدء. اتصل على ' + CALL + '.',
-    horaires: 'الاستشارات بموعد مسبق. اتصل على ' + CALL + ' لمعرفة المواعيد المتوفرة: تقترح العيادة أقرب وقت ممكن، أحياناً في نفس اليوم.',
+    horaires: 'العيادة مفتوحة من الاثنين إلى الجمعة من 10:00 إلى 19:00، والسبت من 10:00 إلى 16:00، ومغلقة الأحد. الاستشارات بموعد مسبق: اتصل على ' + CALL + '. هذه الأوقات من أدلة عامة، الأفضل تأكيدها هاتفياً.',
     urgence: 'إذا كان لديك ألم قوي، سن مكسور أو نزيف: اتصل فوراً على ' + CALL + '. لا تنتظر مع ألم قوي أو انتفاخ. في انتظار ذلك، تجنّب الساخن والسكريات.',
-    adresse: 'العيادة في حي المحطة، الجديدة. الأسهل أن تتصل على ' + CALL + ' ونشرح لك كيف تصل.',
+    adresse: 'العيادة في شارع بن باديس، لوت غاردن سيتي فيلا 6، الجديدة. مفتوحة من الاثنين إلى الجمعة من 10:00 إلى 19:00 والسبت من 10:00 إلى 16:00. الأسهل أن تتصل على ' + CALL + ' ونشرح لك كيف تصل.',
     soins: 'تقدّم العيادة العلاجات العادية (التسوس، الحشو)، إزالة الجير، التبييض، الزرع، التقويم وطوارئ الأسنان. قل لي ما يهمك.',
     detartrage: 'إزالة الجير تُنظّف الأسنان من الجير واللويحة، للثة سليمة. علاج سريع، يُنصح به مرة أو مرتين في السنة. للموعد: ' + CALL + '.',
     blanchiment: 'التبييض يفتّح لون الأسنان دون إتلاف المينا. يُقيّم اللون قبل، وتُشرح النتيجة بصدق. اتصل على ' + CALL + '.',
@@ -388,7 +393,7 @@
     if (has('rendez','rdv','maw3id','maw3ed','reserv','disponibilite','dispo','موعد','حجز')) return 'rdv';
     if (has('tarif','prix','combien','cout','coute','ch7al','chhal','taman','s3ar','devis','ثمن','سعر','بشحال','كم')) return 'tarif';
     if (has('horaire','heure','ouvert','ferme','wa9t','waqt','ouverture','وقت','ساعات')) return 'horaires';
-    if (has('adresse','situe','localis','fin ','carte','plan','lot gare','عنوان','فين')) return 'adresse';
+    if (has('adresse','adr','situe','localis','fin ','carte','plan','lot gare','ben badis','ابن باديس','عنوان','فين')) return 'adresse';
     if (has('detartrage','tartre','nettoyage','جير')) return 'detartrage';
     if (has('blanchiment','blanchir','byed','teinte','تبييض')) return 'blanchiment';
     if (has('implant','زرع')) return 'implant';
@@ -531,6 +536,71 @@
       send(input.value);
       input.value = '';
     });
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Ouvert / fermé — horaires publiés (annuaires), heure d'El Jadida     */
+  /* ------------------------------------------------------------------ */
+  var OPEN_HOURS = {1:[[600,1140]],2:[[600,1140]],3:[[600,1140]],4:[[600,1140]],5:[[600,1140]],6:[[600,960]]};
+
+  function updateOpenState(l) {
+    var el = document.getElementById('openState');
+    if (!el) return;
+    var parts = null;
+    try {
+      parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Africa/Casablanca', weekday:'short', hour:'2-digit', minute:'2-digit', hour12:false}).formatToParts(new Date());
+    } catch (e) { parts = null; }
+    if (!parts) { el.style.display = 'none'; return; }
+
+    var wdMap = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var wd = 0, hh = 0, mi = 0;
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].type === 'weekday' && wdMap[parts[i].value] !== undefined) wd = wdMap[parts[i].value];
+      if (parts[i].type === 'hour') hh = parseInt(parts[i].value, 10) % 24;
+      if (parts[i].type === 'minute') mi = parseInt(parts[i].value, 10);
+    }
+    var mins = hh * 60 + mi;
+
+    function fr(m) { var h = Math.floor(m / 60), r = m % 60; return r ? h + 'h' + (r < 10 ? '0' + r : r) : h + 'h'; }
+    function ar(m) { var h = Math.floor(m / 60), r = m % 60; return (h < 10 ? '0' + h : h) + ':' + (r < 10 ? '0' + r : r); }
+    var days = l === 'ar'
+      ? ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت']
+      : ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+
+    var today = OPEN_HOURS[wd] || [], isOpen = false, closeAt = 0;
+    for (var k = 0; k < today.length; k++) {
+      if (mins >= today[k][0] && mins < today[k][1]) { isOpen = true; closeAt = today[k][1]; }
+    }
+
+    var text;
+    if (isOpen) {
+      el.className = 'open-state is-open';
+      text = l === 'ar' ? 'مفتوح الآن — حتى ' + '\u2066' + ar(closeAt) + '\u2069' : 'Ouvert maintenant — jusqu’à ' + fr(closeAt);
+    } else {
+      var found = false, nd = 0, startAt = 0;
+      for (var d = 0; d < 8 && !found; d++) {
+        var day = (wd + d) % 7, iv = OPEN_HOURS[day] || [];
+        for (var j = 0; j < iv.length; j++) {
+          if (d > 0 || iv[j][0] > mins) { startAt = iv[j][0]; nd = d; found = true; break; }
+        }
+      }
+      if (!found) { el.style.display = 'none'; return; }
+      var openDay = (wd + nd) % 7;
+      el.className = 'open-state is-closed';
+      if (l === 'ar') {
+        var t = '\u2066' + ar(startAt) + '\u2069';
+        text = nd === 0 ? 'مغلق — يفتح على ' + t
+             : nd === 1 ? 'مغلق — يفتح غداً على ' + t
+             : 'مغلق — يفتح ' + days[openDay] + ' على ' + t;
+      } else {
+        text = nd === 0 ? 'Fermé — rouvre à ' + fr(startAt)
+             : nd === 1 ? 'Fermé — ouvre demain à ' + fr(startAt)
+             : 'Fermé — ouvre ' + days[openDay] + ' à ' + fr(startAt);
+      }
+    }
+    el.textContent = text;
+    el.style.display = '';
+    el.setAttribute('title', l === 'ar' ? 'حسب أوقات العمل المنشورة (إرشادية)' : 'Selon les horaires publiés (indicatifs)');
   }
 
   /* ------------------------------------------------------------------ */
