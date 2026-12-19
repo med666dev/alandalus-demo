@@ -366,7 +366,6 @@
       }
       return false;
     }
-    if (has('bonjour','bonsoir','salam','salut','hello','sbah','labas','cc','مرحبا','سلام')) return 'greeting';
     if (has('urgence','urgent','douleur','dlam','kaywja3','kaywje3','saigne','casse','abces','gonfle','الم','وجع','طوارئ','نزيف')) return 'urgence';
     if (has('rendez','rdv','maw3id','maw3ed','reserv','disponibilite','dispo','موعد','حجز')) return 'rdv';
     if (has('tarif','prix','combien','cout','coute','ch7al','chhal','taman','s3ar','devis','ثمن','سعر','بشحال','كم')) return 'tarif';
@@ -382,7 +381,10 @@
     if (has('enfant','enfants','bebe','طفل','اطفال','أطفال')) return 'enfant';
     if (has('paiement','payer','carte','especes','دفع','نقدا')) return 'paiement';
     if (has('soin','soins','traitement','propose','faites','specialit','علاج')) return 'soins';
-    if (has('merci','chokran','choukran','safi','au revoir','bye','شكرا')) return 'merci';
+    if (has('merci','chokran','choukran','au revoir','bye','شكرا')) return 'merci';
+    /* une salutation seule n'est reconnue qu'en dernier : « salam, bghit maw3id »
+       doit répondre sur le rendez-vous, pas par un bonjour */
+    if (has('bonjour','bonsoir','salam','salut','hello','sbah','labas','cc','مرحبا','سلام')) return 'greeting';
     return 'fallback';
   }
 
