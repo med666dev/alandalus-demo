@@ -18,6 +18,8 @@
   var I18N = {
     fr: {
       'skip': 'Aller au contenu',
+      'demo.bar': 'Aperçu non officiel — cette page est une proposition de site. Ce n’est pas le site de la clinique.',
+      'demo.close': 'Masquer cet avertissement',
       'brand.name': 'Clinique Dentaire Al Andalus',
       'brand.sub': 'Dr Biyad Mohammed Chouaib · El Jadida',
       'nav.services': 'Soins', 'nav.how': 'Déroulement', 'nav.reviews': 'Avis', 'nav.faq': 'FAQ', 'nav.contact': 'Accès',
@@ -111,6 +113,8 @@
 
     ar: {
       'skip': 'الانتقال إلى المحتوى',
+      'demo.bar': 'معاينة غير رسمية — هذه الصفحة اقتراح موقع، وليست الموقع الرسمي للعيادة.',
+      'demo.close': 'إخفاء هذا التنبيه',
       'brand.name': 'عيادة الأندلس لطب الأسنان',
       'brand.sub': 'الدكتور بياض محمد شعيب · الجديدة',
       'nav.services': 'العلاجات', 'nav.how': 'كيف تسير الأمور', 'nav.reviews': 'التقييمات', 'nav.faq': 'أسئلة شائعة', 'nav.contact': 'الوصول',
@@ -225,6 +229,11 @@
       var k = phs[j].getAttribute('data-i18n-ph');
       if (dict[k]) phs[j].setAttribute('placeholder', dict[k]);
     }
+    var arias = document.querySelectorAll('[data-i18n-label]');
+    for (var a = 0; a < arias.length; a++) {
+      var ak = arias[a].getAttribute('data-i18n-label');
+      if (dict[ak]) arias[a].setAttribute('aria-label', dict[ak]);
+    }
     var labels = document.querySelectorAll('[data-lang-label]');
     for (var l = 0; l < labels.length; l++) {
       labels[l].classList.toggle('is-on', labels[l].getAttribute('data-lang-label') === lang);
@@ -234,6 +243,15 @@
     if (chatStarted) {
       resetChat();
     }
+  }
+
+  var demoBar = document.getElementById('demoBar');
+  var demoBarClose = document.getElementById('demoBarClose');
+  if (demoBar && demoBarClose) {
+    demoBarClose.addEventListener('click', function () {
+      document.documentElement.setAttribute('data-demo', 'off');
+      try { localStorage.setItem('alandalus_demo_bar', 'off'); } catch (e) {}
+    });
   }
 
   var langToggle = document.getElementById('langToggle');

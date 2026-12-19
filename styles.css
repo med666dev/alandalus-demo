@@ -402,3 +402,24 @@ h1,h2,h3{text-wrap:balance}
 @media (max-width:380px){
   .brand-txt strong{-webkit-line-clamp:3}
 }
+
+
+/* ---------- bandeau de démonstration ---------- */
+.demo-bar{
+  background:linear-gradient(90deg,#123a44,#0b2b33);color:#f2e4c6;
+  font-size:12.5px;line-height:1.4;border-bottom:1px solid rgba(255,255,255,.10);
+}
+.demo-bar-inner{display:flex;align-items:center;gap:9px;padding:8px 16px;min-height:38px}
+.demo-bar-ico{flex:0 0 auto;color:var(--gold)}
+.demo-bar p{margin:0;flex:1;text-wrap:pretty}
+.demo-bar-close{
+  flex:0 0 auto;width:28px;height:28px;border-radius:8px;cursor:pointer;
+  border:1px solid rgba(242,228,198,.34);background:transparent;color:#f2e4c6;
+  font:inherit;font-size:12px;line-height:1;display:grid;place-items:center;
+}
+.demo-bar-close:hover{background:rgba(242,228,198,.14)}
+html[data-demo="off"] .demo-bar{display:none}
+@media (min-width:760px){
+  .demo-bar{font-size:13px}
+  .demo-bar-inner{padding:9px 20px;gap:10px}
+}
